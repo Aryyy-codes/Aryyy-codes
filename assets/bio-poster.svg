@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 232" width="218" height="232" role="img" aria-label="B.Tech ECE '29 build code and circuits. Arduino Tinkercad problem solver.">
+  <style>
+    .pg { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-weight: 800; fill: #F5F5F5; }
+    .pg-dim { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-weight: 800; fill: #9CA3AF; }
+  </style>
+  <rect width="218" height="232" fill="none" />
+  <text class="pg" x="4" y="26" font-size="25" textLength="210" lengthAdjust="spacingAndGlyphs">B.Tech ECE '29</text>
+  <text class="pg-dim" x="4" y="72" font-size="56" textLength="210" lengthAdjust="spacingAndGlyphs">build</text>
+  <text class="pg" x="4" y="109" font-size="45" textLength="210" lengthAdjust="spacingAndGlyphs">code &amp;</text>
+  <text class="pg" x="4" y="142" font-size="37" textLength="210" lengthAdjust="spacingAndGlyphs">circuits.</text>
+  <text class="pg-dim" x="4" y="165" font-size="20" textLength="210" lengthAdjust="spacingAndGlyphs">Arduino • Tinkercad</text>
+  <text class="pg" x="4" y="196" font-size="38" textLength="210" lengthAdjust="spacingAndGlyphs">problem</text>
+  <text class="pg" x="4" y="226" font-size="41" textLength="210" lengthAdjust="spacingAndGlyphs">solver.</text>
+</svg>
