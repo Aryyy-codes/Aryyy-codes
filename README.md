@@ -1,91 +1,67 @@
 <div align="center">
 
-<!-- Profile Views Counter -->
-<img src="https://komarev.com/ghpvc/?username=Aryyy-codes&label=Profile+Views&color=27272A&style=flat-square" alt="Profile Views" />
+<!-- Compact Profile Views Badge -->
+<img src="https://komarev.com/ghpvc/?username=Aryyy-codes&label=views&color=18181B&style=flat-square" alt="Profile Views" />
 
 <br/><br/>
 
-<!-- 1. Wide Rectangular Pixel-Art Nameplate (320px wide, 3:1 ratio) -->
-<img src="./assets/name-pixel.svg" alt="ARYAN MISHRA" width="320" />
+<!-- 1. Wide Rectangular Pixel-Art Nameplate (kept wide!) -->
+<img src="./assets/name-pixel.svg" alt="ARYAN MISHRA" width="340" />
 
 <br/><br/>
 
-<!-- 2. Exact 1:1 Square Poster Block (320x320, 3x Retina Transparent PNG) -->
-<img src="./assets/bio-poster.png" alt="B.Tech ECE '29 — build code & circuits. Arduino • Tinkercad. problem solver." width="320" />
+<!-- 2. High-Contrast Square Poster Block (215x215, 3x Retina Transparent PNG) -->
+<img src="./assets/bio-poster-v2.png" alt="B.Tech ECE '29 — build code & hardware. Arduino. circuits. Tinkercad • Nano. solver." width="215" />
 
 <br/><br/>
 
-<!-- 3. Mathematically matched 320px Controls Row: 64px circle + 12px gap + 244px capsule -->
+<!-- 3. Compact Controls Row (44px circle + 8px gap + 172px capsule) -->
 <p align="center">
-  <img src="./assets/halo-icon.gif" alt="Code icon" width="64" height="64" valign="middle" />
-  &nbsp;&nbsp;
+  <img src="./assets/halo-icon.gif" alt="Code icon" width="44" height="44" valign="middle" />
+  &nbsp;
   <a href="https://aryanmishra.me" target="_blank">
-    <img src="./assets/portfolio-pill.gif" alt="Visit aryanmishra.me" width="244" height="64" valign="middle" />
+    <img src="./assets/portfolio-pill.gif" alt="Visit aryanmishra.me" width="172" height="45" valign="middle" />
   </a>
 </p>
 
-<br/>
-
----
-
-### Tech Stack
-
-<br/>
-
-![C](https://img.shields.io/badge/C-14161A?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-14161A?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-14161A?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-14161A?style=for-the-badge&logo=css3&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino_(Nano_%2F_Uno)-14161A?style=for-the-badge&logo=arduino&logoColor=white)
-![Tinkercad](https://img.shields.io/badge/Tinkercad-14161A?style=for-the-badge&logo=autodesk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-14161A?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-14161A?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-14161A?style=for-the-badge&logo=vercel&logoColor=white)
-![Graphic Design](https://img.shields.io/badge/Graphic_Design-14161A?style=for-the-badge&logo=canva&logoColor=white)
-
-<br/>
-
----
-
-### Selected Work
-
 </div>
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Automatic Component Detector</strong> &nbsp;<sub><code>ECE</code></sub><br/>
-      Hardware project built with <strong>Arduino Nano</strong> and developed &amp; simulated using <strong>Tinkercad</strong>.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryyy-codes/Handstand-Checker">Handstand-Checker</a></strong> &nbsp;<sub><code>JS</code></sub><br/>
-      SIH competition website project built under my leadership.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryyy-codes/Aryans-Resume">Aryans-Resume</a></strong> &nbsp;<sub><code>WEB</code></sub><br/>
-      Interactive portfolio &amp; resume (<code>aryanmishra.me</code>) with custom animations and UI polish.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryyy-codes/Stealth-Notepad">Stealth-Notepad</a></strong> &nbsp;<sub><code>APP</code></sub><br/>
-      Clean, minimal distraction-free notes app.
-    </td>
-  </tr>
-</table>
+---
 
-<br/>
+#### `01` &nbsp; Stack
+
+<p>
+  <img src="https://img.shields.io/badge/C-18181B?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Arduino_(Nano_%2F_Uno)-18181B?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Tinkercad-18181B?style=flat-square&logo=autodesk&logoColor=white" alt="Tinkercad" />
+  <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Graphic_Design-18181B?style=flat-square&logo=canva&logoColor=white" alt="Graphic Design" />
+</p>
+
+---
+
+#### `02` &nbsp; Projects
+
+| Project | Focus | Summary |
+| :--- | :---: | :--- |
+| **Automatic Component Detector** | `ECE` | Hardware build using **Arduino Nano** & **Tinkercad**. |
+| **[Handstand-Checker](https://github.com/Aryyy-codes/Handstand-Checker)** | `JS` | SIH competition website project built under my leadership. |
+| **[Aryans-Resume](https://github.com/Aryyy-codes/Aryans-Resume)** | `WEB` | Interactive portfolio & resume (`aryanmishra.me`). |
+| **[Stealth-Notepad](https://github.com/Aryyy-codes/Stealth-Notepad)** | `APP` | Clean, minimal distraction-free notes app. |
+
+---
+
+#### `03` &nbsp; Stats
 
 <div align="center">
 
----
-
-### Stats
-
-<br/>
-
-<img height="165" src="./assets/top-langs.svg" alt="Most Used Languages" />
+<img height="145" src="./assets/top-langs.svg" alt="Most Used Languages" />
 &nbsp;
-<img height="165" src="https://streak-stats.demolab.com?user=Aryyy-codes&background=0D1117&border=27272A&stroke=27272A&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A1A1AA&sideLabels=71717A&dates=71717A" alt="GitHub Streak Stats" />
+<img height="145" src="https://streak-stats.demolab.com?user=Aryyy-codes&background=0D1117&border=27272A&stroke=27272A&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A1A1AA&sideLabels=71717A&dates=71717A" alt="GitHub Streak Stats" />
 
 </div>
