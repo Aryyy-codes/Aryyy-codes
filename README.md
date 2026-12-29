@@ -84,7 +84,7 @@
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryyy-codes&layout=compact&bg_color=0D1117&title_color=FFFFFF&text_color=A1A1AA&border_color=27272A&hide_border=false" alt="Most Used Languages" />
+<img height="165" src="./assets/top-langs.svg" alt="Most Used Languages" />
 &nbsp;
 <img height="165" src="https://streak-stats.demolab.com?user=Aryyy-codes&background=0D1117&border=27272A&stroke=27272A&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A1A1AA&sideLabels=71717A&dates=71717A" alt="GitHub Streak Stats" />
 
