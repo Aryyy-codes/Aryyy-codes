@@ -1,23 +1,26 @@
 <div align="center">
 
-<!-- Profile Views Counter (subtle dark monochrome) -->
+<!-- Profile Views Counter -->
 <img src="https://komarev.com/ghpvc/?username=Aryyy-codes&label=Profile+Views&color=27272A&style=flat-square" alt="Profile Views" />
 
 <br/><br/>
 
-<!-- Hero: Centered & responsive on both PC (side-by-side) and Android (stacked & centered) -->
-<p align="center">
-  <img src="./assets/name-pixel.svg" alt="ARYAN MISHRA" width="290" valign="middle" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/bio-poster.svg" alt="B.Tech ECE '29 — build code & circuits. Arduino • Tinkercad. problem solver." width="205" valign="middle" />
-</p>
+<!-- 1. Wide Rectangular Pixel-Art Nameplate (320px wide, 3:1 ratio) -->
+<img src="./assets/name-pixel.svg" alt="ARYAN MISHRA" width="320" />
 
-<!-- Liquid-Glass Halo Icon + Clickable Portfolio Capsule -->
+<br/><br/>
+
+<!-- 2. Exact 1:1 Square Poster Block (320x320, 3x Retina Transparent PNG) -->
+<img src="./assets/bio-poster.png" alt="B.Tech ECE '29 — build code & circuits. Arduino • Tinkercad. problem solver." width="320" />
+
+<br/><br/>
+
+<!-- 3. Mathematically matched 320px Controls Row: 64px circle + 12px gap + 244px capsule -->
 <p align="center">
-  <img src="./assets/halo-icon.gif" alt="Code icon" height="58" valign="middle" />
-  &nbsp;
+  <img src="./assets/halo-icon.gif" alt="Code icon" width="64" height="64" valign="middle" />
+  &nbsp;&nbsp;
   <a href="https://aryanmishra.me" target="_blank">
-    <img src="./assets/portfolio-pill.gif" alt="Visit aryanmishra.me" height="58" valign="middle" />
+    <img src="./assets/portfolio-pill.gif" alt="Visit aryanmishra.me" width="244" height="64" valign="middle" />
   </a>
 </p>
 
